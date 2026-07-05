@@ -198,4 +198,4 @@ The dashboard provides a clear and interactive overview of online store sales pe
 
 **Sadia Akther Nipa**
 
-If you use this project as part of your portfolio, update this section with your name, LinkedIn profile, and GitHub profile.
+
